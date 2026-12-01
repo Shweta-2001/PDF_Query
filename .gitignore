@@ -1,0 +1,70 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Testing & linting
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# ChromaDB / Vector stores
+chroma_db/
+vectorstore/
+faiss_index/
+persist/
+storage/
+
+# Uploads & generated files
+uploads/
+outputs/
+reports/
+temp/
+tmp/
+
+# Frontend (React/Vite)
+frontend/node_modules/
+frontend/dist/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Coverage reports
+.coverage
+htmlcov/
+
+# Credentials & secrets
+credentials.json
+service-account.json
+secrets.json

@@ -1,0 +1,279 @@
+.shell {
+  width: min(880px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 28px 0 40px;
+}
+
+.topbar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.eyebrow {
+  margin: 0 0 4px;
+  color: var(--green);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-family: Fraunces, Georgia, serif;
+  font-size: 2.4rem;
+  font-weight: 560;
+  letter-spacing: -0.03em;
+}
+
+.exit,
+.composer button,
+.confirm button {
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.exit {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 10px 16px;
+}
+
+.exit:hover:not(:disabled) {
+  border-color: var(--ink);
+}
+
+.banner,
+.notice {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+
+.banner {
+  background: #fde8e4;
+  color: #8a2b1f;
+}
+
+.notice {
+  background: #e7f3ee;
+  color: #0f513c;
+}
+
+.upload-panel {
+  margin-top: 8px;
+}
+
+.drop {
+  position: relative;
+  display: grid;
+  gap: 8px;
+  min-height: 280px;
+  place-content: center;
+  padding: 32px;
+  text-align: center;
+  background: var(--card);
+  border: 1.5px dashed #c8bba8;
+  border-radius: 22px;
+  cursor: pointer;
+}
+
+.drop-active {
+  border-color: var(--green);
+  background: #f3faf7;
+}
+
+.drop input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.drop-title {
+  font-family: Fraunces, Georgia, serif;
+  font-size: 2rem;
+}
+
+.drop-copy {
+  max-width: 36ch;
+  margin: 0 auto;
+  color: var(--muted);
+}
+
+.chat {
+  display: grid;
+  gap: 14px;
+}
+
+.doc-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.doc-line span {
+  color: var(--muted);
+}
+
+.confirm {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  background: #fff7ea;
+  border: 1px solid #ead7b2;
+  border-radius: 14px;
+}
+
+.confirm p {
+  margin: 0;
+}
+
+.confirm div {
+  display: flex;
+  gap: 8px;
+}
+
+.confirm button {
+  padding: 8px 14px;
+  background: white;
+  border: 1px solid var(--line);
+}
+
+.confirm .danger {
+  background: #8a2b1f;
+  color: white;
+  border-color: #8a2b1f;
+}
+
+.thread {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-height: 360px;
+  max-height: 58vh;
+  overflow: auto;
+  padding: 4px 2px 8px;
+}
+
+.empty,
+.pending {
+  margin: 0;
+  color: var(--muted);
+}
+
+.bubble {
+  max-width: 78%;
+  padding: 12px 14px;
+  border-radius: 16px;
+}
+
+.bubble p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.mine {
+  justify-self: end;
+  background: var(--ink);
+  color: #f7f3ec;
+}
+
+.reply {
+  justify-self: start;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
+
+.failed {
+  color: #8a2b1f;
+}
+
+details {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+summary {
+  cursor: pointer;
+}
+
+details ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+details li + li {
+  margin-top: 6px;
+}
+
+.composer {
+  display: flex;
+  gap: 8px;
+}
+
+.composer input {
+  flex: 1;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 14px 16px;
+  font: inherit;
+  background: white;
+}
+
+.composer input:focus {
+  outline: 2px solid #b7ddd0;
+  border-color: var(--green);
+}
+
+.composer button {
+  padding: 0 20px;
+  background: var(--green);
+  color: white;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 640px) {
+  .topbar,
+  .confirm,
+  .doc-line {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .bubble {
+    max-width: 100%;
+  }
+
+  .thread {
+    min-height: 160px;
+    max-height: 46vh;
+  }
+
+  h1,
+  .drop-title {
+    font-size: 1.8rem;
+  }
+}

@@ -1,0 +1,26 @@
+:root {
+  --paper: #f3efe6;
+  --ink: #1e1a16;
+  --green: #146c54;
+  --muted: #6d645b;
+  --line: #e2d8cb;
+  --card: #fffdf8;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: Outfit, "Segoe UI", sans-serif;
+  line-height: 1.45;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+button,
+input {
+  color: inherit;
+}

@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-chroma
+chromadb
+langchain-groq
+groq
+openai
+PyPDF2
+python-dotenv
+fastapi
+uvicorn
+python-multipart
